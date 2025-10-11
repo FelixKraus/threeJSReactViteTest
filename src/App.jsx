@@ -84,7 +84,7 @@ function AudioComponent() {
     
     const sound = new Audio(listener);
     const audioLoader = new AudioLoader();
-    audioLoader.load('/sound.mp3', (buffer) => {
+    audioLoader.load('./sound.mp3', (buffer) => {
       sound.setBuffer(buffer);
       sound.setLoop(true);
       sound.setVolume(0.5);
